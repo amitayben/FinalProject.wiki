@@ -123,3 +123,15 @@ Project's diary log:
 
 * working on the prototype
 
+###<u>26/03/2017:</U>
+
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
+
+* Project's same big changes at client server, moving from google servers to IBM servers
+* Change application requirements due to customer use at the GPS feature:
+* #TODO:  Search location by google API
+          Move the marker text to a text view below the marker
+          Make radius length by standard: S M L
+          Edit option by clicking the marker – change radius or delete/OK (icon buttons)
+
+
