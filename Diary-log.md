@@ -134,4 +134,14 @@ Project's diary log:
           Make radius length by standard: S M L
           Edit option by clicking the marker – change radius or delete/OK (icon buttons)
 
+###<u>02/04/2017:</U>
 
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
+
+###<u>09/04/2017:</U>
+
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
+
+###<u>23/04/2017:</U>
+
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
