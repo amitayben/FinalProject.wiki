@@ -145,3 +145,81 @@ Project's diary log:
 ###<u>23/04/2017:</U>
 
 * <b>meeting at client Hanan Lipskin at masschallenge</b>
+
+###<u>28/04/2017:</U>
+
+* <b>Team meeting </b>
+
+* working on the tasks
+
+###<u>12-13/05/2017:</U>
+
+* <b>Team meeting </b>
+
+* finish the geofence
+* fix the DB
+
+
+###<u>14/05/2017:</U>
+
+* <b>Meeting with our academic guide - Royi Itzhak</b>
+
+###<u>15/05/2017:</U>
+
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
+* get instruction for the Time usage feature
+
+###<u>19-20/05/2017:</U>
+
+* <b>Team meeting </b>
+* working on the time usage
+
+###<u>26-27/05/2017:</U>
+
+* <b>Team meeting </b>
+* working on the time usage
+
+###<u>28/05/2017:</U>
+
+* <b>meeting at client Hanan Lipskin at masschallenge</b>
+* showing the Time usage feature
+
+###<u>2-3/06/2017:</U>
+
+* <b>Team meeting </b>
+* change the time usage xml and inject it to the app
+
+###<u>04/05/2017:</U>
+
+* <b>Sky meeting with Doron</b>
+
+###<u>9-10/06/2017:</U>
+
+* <b>Team meeting </b>
+* add Day,Week,Month options
+* add Total time
+
+###<u>12/05/2017:</U>
+
+* <b>Sky meeting with Dr.Yagel Reuven at JCE</b>
+
+
+###<u>13/05/2017:</U>
+
+* <b>Sky meeting with Doron</b>
+
+###<u>16-18/06/2017:</U>
+
+* <b>Team meeting </b>
+* Working on the Book
+
+
+###<u>18/06/2017:</U>
+
+* <b>Meeting with our academic guide - Royi Itzhak</b>
+
+
+###<u>20-21/06/2017:</U>
+
+* <b>Team meeting </b>
+* Working on the Book
